@@ -78,7 +78,7 @@ img {
 }
 
 .home-page {
-    background-image: url("backgroundindex.jpg");
+    background-image: url("../backgroundindex.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -160,7 +160,25 @@ img {
 
 /* background for about page */
 .about-page {
-    background-image: url("backgroundabout.jpg");
+    background-image: url("../backgroundabout.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+/* HELP & CONTACT PAGE */
+.help-container {
+    border: 2px solid purple;
+    padding: 20px;
+    margin: 20px auto;
+    width: 85%;
+    background-color: rgba(255, 255, 255, 0.85);
+}
+
+/* background for help & contact page */
+.help-page {
+    background-image: url("../backgroundabout.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
